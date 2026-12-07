@@ -171,7 +171,9 @@
   />
 </h3>
 
+
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Machine-King&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4EDCF2&icon_color=FD04FE&text_color=C9D1D9" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Machine-King&layout=normal&hide_border=true&bg_color=0D1117&title_color=4EDCF2&text_color=C9D1D9" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Machine-King&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4EDCF2&icon_color=FD04FE&text_color=C9D1D9"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Machine-King&layout=normal&hide_border=true&bg_color=0D1117&title_color=4EDCF2&text_color=C9D1D9"/>
 </p>
+
